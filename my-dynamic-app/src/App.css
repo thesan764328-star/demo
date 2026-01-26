@@ -1,0 +1,36 @@
+.App{
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background:linear-gradient(135deg, #f5f7fa 0%,#c3cfe2 100%);
+  color:cornflowerblue;
+}
+h1{
+  font-size: medium;
+  margin-bottom: auto;
+  font-color:transparent;
+  font-weight: 800;
+}
+p{
+  font-size: 1.3rem;
+  color:#636e72;
+  max-width:600px;
+  margin:0 auto;
+}
+header{
+  padding:1.5rem;
+  background:rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  border-bottom:1px solid rgba(255, 255, 255, 0.3);
+  box-shadow:0 4px 6px rgba(0, 0, 0, 0.05);
+}
+footer{
+  padding:2rem;
+  background: #2d3436;
+  color: #dfe6e9;
+  font-size:0.9rem;
+  letter-spacing: 1px;
+}
